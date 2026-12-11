@@ -1,0 +1,10 @@
+{
+  "name": "Remix Gimin 2",
+  "description": "مساعد ذكي باللغة العربية والإنجليزية بتصميم جيمي نوي مع بحث الويب وإدارة محفظة فودافون كاش وتصدير الكود المصدري.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
